@@ -11,7 +11,7 @@ window.SADA_EVENTS = [
 {
   "order": 0,
   "date": "2026-12-04T19:30:00+03:00",
-  "displayDate": "Friday, December 4, 2026 · 7:30 PM",
+  "displayDate": "Saturday, December 5, 2026 · 7:30 PM",
   "type": "Film screening",
   "title": "The Battle of Algiers",
   "guest": "Gillo Pontecorvo",
