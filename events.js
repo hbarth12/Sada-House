@@ -10,7 +10,7 @@ window.SADA_LABELS = {
 window.SADA_EVENTS = [
 {
   "order": 0,
-  "date": "2026-12-04T19:30:00+03:00",
+  "date": "2026-12-05T19:30:00+03:00",
   "displayDate": "Saturday, December 5, 2026 · 7:30 PM",
   "type": "Film screening",
   "title": "The Battle of Algiers",
